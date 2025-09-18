@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Bai10_BienLaiTienDien/Bai10_BienLaiTienDien.iml" filepath="$PROJECT_DIR$/Bai10_BienLaiTienDien/Bai10_BienLaiTienDien.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai1_PhanSo/Bai1_PhanSo.iml" filepath="$PROJECT_DIR$/Bai1_PhanSo/Bai1_PhanSo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai2_CanBo/Bai2_CanBo.iml" filepath="$PROJECT_DIR$/Bai2_CanBo/Bai2_CanBo.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai3_TaiLieu/Bai3_TaiLieu.iml" filepath="$PROJECT_DIR$/Bai3_TaiLieu/Bai3_TaiLieu.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai4_TuyenSinh/Bai4_TuyenSinh.iml" filepath="$PROJECT_DIR$/Bai4_TuyenSinh/Bai4_TuyenSinh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai5_KhuPho/Bai5_KhuPho.iml" filepath="$PROJECT_DIR$/Bai5_KhuPho/Bai5_KhuPho.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai6_KhachSan/Bai6_KhachSan.iml" filepath="$PROJECT_DIR$/Bai6_KhachSan/Bai6_KhachSan.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai7_HocSinh/Bai7_HocSinh.iml" filepath="$PROJECT_DIR$/Bai7_HocSinh/Bai7_HocSinh.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai8_CanBoGiaoVien/Bai8_CanBoGiaoVien.iml" filepath="$PROJECT_DIR$/Bai8_CanBoGiaoVien/Bai8_CanBoGiaoVien.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Bai9_ThuVien/Bai9_ThuVien.iml" filepath="$PROJECT_DIR$/Bai9_ThuVien/Bai9_ThuVien.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/BaiTap.iml" filepath="$PROJECT_DIR$/.idea/BaiTap.iml" />
+    </modules>
+  </component>
+</project>
